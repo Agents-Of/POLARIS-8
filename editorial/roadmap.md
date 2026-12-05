@@ -33,9 +33,9 @@ A second thread crosses these dependencies: access to evidence is not use of evi
 
 ## Open editorial decisions
 
-- **I needs a deeper treatment of counting.** Existing counter exhibits demonstrate arithmetic but not why language models fail to count their own occasions, nor the difference between a model trained on textual traces and a system supplied with live harness evidence. Develop before treating counting as achieved.
-- **II needs a physical light-clock exhibit.** Show the apparatus rest frame and a sideways-moving apparatus frame, with a common sequence of reflections and different spatial paths. Distinguish zero proper time on null paths from an invalid photon rest frame. The analogy is foundational, not decorative.
-- **VI is the proposed home for the removed civil day/week exhibit**, if it earns its place by explaining coupled versus independent rates and nested periods. Do not reinstate it simply because it exists.
+- **I: implemented first expansion.** The difficulty of one more develops unit, origin, recognition, persistence and attention, with an archive-counting exhibit. Review whether this establishes counting before recurrence.
+- **II: implemented first expansion.** Physical light-clock derivation and interactive rest/moving-frame comparison now precede discrete oscillation. Review conceptual depth and diagram behavior.
+- **VI: civil day/week exhibit relocated.** It now contrasts a fixed 7:1 angular coupling with independent agentic event streams.
 - **VII/VIII must distinguish four obligations:** mark compactions; assign occasions to differentiated parts; materialize founding part specifications; recognize bounded return and distinct whole-body identity. Overexpression of station and failure to stop/return are separate failures.
 - **V must carry the inference-time multi-headed attention thesis**, not confuse it with trained transformer heads. Establish how available relational addresses become actual objects of attention.
 - Preserve literary openings without defensive qualifications unless a real ambiguity requires repair in the ensuing exposition.
@@ -45,4 +45,4 @@ A second thread crosses these dependencies: access to evidence is not use of evi
 
 Steer at the level of a movement, a chapter objective, or a dependency. A proposed change to an early premise requires checking every later chapter that consumes it. Update this map alongside substantial revisions; distinguish implemented prose from planned work. Do not use this map as a substitute for reviewing the actual manuscript.
 
-Current status: second prologue review incorporated; downstream counting and physical light-clock development remain planned, not complete. Native verification of the latest branch and browser testing remain outstanding.
+Current status: second prologue review and downstream I, II, VI expansions incorporated. Adapted verifier passed on all twelve pages, ten scripts, 10,098 oriented states and all 720 permutations, including new clock identities. Native Node and browser testing of this revision remain outstanding.
