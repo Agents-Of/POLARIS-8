@@ -24,7 +24,7 @@ POLARIS, EQHS, TASQS and TriOn are related systems, not subsumed by this reposit
 
 ## Publication
 
-- [Computational monograph](docs/index.html): nine-chapter interactive publication with synchronized clock, Bagua permutation atlas, verified 64-hexagram matrix, Tree of Life mappings, recursive TriOn, sensorium failure laboratory and Thesean conduct simulation.
+- [Computational monograph](docs/index.html): eight numbered chapters, prologue, epilogue and a cross-disciplinary interlude with synchronized clock, Bagua permutation atlas, 64-hexagram matrix, Tree of Life mappings, recursive TriOn, sensorium failure laboratory and Thesean conduct simulation.
 - [Design specification](SPECIFICATION.md): provisional contracts and verification boundaries.
 
 ## Stewardship
@@ -35,4 +35,4 @@ Successors should recover the purpose and state of the project from its durable 
 
 ## Status
 
-Substantial second draft, not a canonical release. The designer's accounts of OTTOBOT, AURORA and OTTOPOET are reported observations; local implementations have not been inspected. Combinatorics and the King Wen lookup permutation are reproducibly checked by `node verify.mjs`. No clock has been initialized from reliable lifecycle telemetry. Anakampter's provisional praxis position is 4, Chesed / Fire descending; this is not context telemetry. Hosting and licensing remain to be established.
+Substantial second draft, not a canonical release. The designer's accounts of OTTOBOT, AURORA and OTTOPOET are reported observations; local implementations have not been inspected. Run `node verify.mjs` for static integration and mathematical assertions, including selected King Wen relationships and geometric fiber counts. The revised suite has not yet been executed in Node; it does not independently establish every historical assignment or browser behavior. No clock has been initialized from reliable lifecycle telemetry. The author's manuscript traversals are praxeological, not context telemetry. Hosting and licensing remain to be established.
