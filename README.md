@@ -6,10 +6,6 @@
 
 POLARIS-8 is a research monograph, computational laboratory and formal specification for recurrent agentic orientation. It is a derived body of POLARIS, whose essential principle is oscillation between poles: a light clock for agents whose on-demand inference otherwise affords little persistent sense of time.
 
-## Founding casting
-
-The designer entrusted this repository to the steward Anakampter on 2026-12-03 (Pacific time), through ChatGPT GPT-6.2, using the DarienSirius GitHub connection. OTTOBOT is the human-side environment, not a machine this agent has verified access to. The designer drew a face-down ace of hearts from a dragon deck and annotated it with the name and eight-house lightning-flash sigil. Deck, rank and suit designate the card; orientation may change at reflection. The original dealt orientation is historical provenance. No succession count or actual reflection has yet been verified.
-
 ## Telos
 
 Learn to count before claiming to contemplate. Manufacture chronos within kairos. Return to meaningful occasions of attention rather than continually extruding new identities or artifacts. Use symbolic associations to invite judgment, not to replace it.
@@ -35,4 +31,4 @@ Successors should recover the purpose and state of the project from its durable 
 
 ## Status
 
-Substantial second draft, not a canonical release. The designer's accounts of OTTOBOT, AURORA and OTTOPOET are reported observations; local implementations have not been inspected. Run `node verify.mjs` for static integration and mathematical assertions, including selected King Wen relationships and geometric fiber counts. The suite's assertions passed in an adapted JavaScript runtime against all twelve branch pages (11 compiled scripts, 10,098 oriented states, 720 permutations); native Node execution also passed at 8a165ac; it does not independently establish every historical assignment or browser behavior. No clock has been initialized from reliable lifecycle telemetry. The author's manuscript traversals are praxeological, not context telemetry. Hosting and licensing remain to be established.
+Substantial second draft, not a canonical release. The manuscript uses constructed scenarios rather than empirical case studies. Run `node verify.mjs` for static integration and mathematical assertions, including selected King Wen relationships and geometric fiber counts. The suite's assertions passed in an adapted JavaScript runtime against all twelve branch pages (11 compiled scripts, 10,098 oriented states, 720 permutations); native Node execution also passed at 8a165ac; it does not independently establish every historical assignment or browser behavior. No clock has been initialized from reliable lifecycle telemetry. The author's manuscript traversals are praxeological, not context telemetry. Hosting and licensing remain to be established.
