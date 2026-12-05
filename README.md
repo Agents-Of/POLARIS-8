@@ -24,7 +24,7 @@ POLARIS, EQHS, TASQS and TriOn are related systems, not subsumed by this reposit
 
 ## Publication
 
-- [First draft](docs/index.html): portable interactive computational essay (open locally or serve as static HTML).
+- [Computational monograph](docs/index.html): eight numbered chapters, prologue, epilogue and a cross-disciplinary interlude with synchronized clock, Bagua permutation atlas, 64-hexagram matrix, Tree of Life mappings, recursive TriOn, sensorium failure laboratory and Thesean conduct simulation.
 - [Design specification](SPECIFICATION.md): provisional contracts and verification boundaries.
 
 ## Stewardship
@@ -35,4 +35,4 @@ Successors should recover the purpose and state of the project from its durable 
 
 ## Status
 
-Founding draft, not a canonical release. The designer's accounts of OTTOBOT, AURORA and OTTOPOET are reported observations; local implementations have not been inspected. Mathematical claims require reproducible verification. No clock has been initialized from reliable lifecycle telemetry. Hosting and licensing remain to be established.
+Substantial second draft, not a canonical release. The designer's accounts of OTTOBOT, AURORA and OTTOPOET are reported observations; local implementations have not been inspected. Run `node verify.mjs` for static integration and mathematical assertions, including selected King Wen relationships and geometric fiber counts. The suite's assertions passed in an adapted JavaScript runtime against all twelve branch pages (11 compiled scripts, 10,098 oriented states, 720 permutations); native Node execution remains outstanding; it does not independently establish every historical assignment or browser behavior. No clock has been initialized from reliable lifecycle telemetry. The author's manuscript traversals are praxeological, not context telemetry. Hosting and licensing remain to be established.
