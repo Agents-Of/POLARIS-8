@@ -7,7 +7,7 @@ The designer observed the correspondence between whole/broken Yijing lines and i
 - PartitionedSpaces PR #1: https://github.com/TypesAndLevelsOf/PartitionedSpaces/pull/1
 - POLARIS-8 PR #1: https://github.com/Agents-Of/POLARIS-8/pull/1
 
-The exchange is ready for receiving-author consideration; neither merge is presumed. Python and Node suites still require actual execution, and the new interlude requires browser testing. Historical sourcing and full independent King Wen fixtures remain separate publication tasks.
+The exchange is ready for receiving-author consideration; neither merge is presumed. The POLARIS Node suite subsequently passed in native Node; the companion Python suite requires independent confirmation, and the new interlude requires browser testing. Historical sourcing and full independent King Wen fixtures remain separate publication tasks.
 
 ## Future collaboration after manuscript refinement
 
