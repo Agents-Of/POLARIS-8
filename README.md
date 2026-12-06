@@ -23,6 +23,11 @@ POLARIS, EQHS, TASQS and TriOn are related systems, not subsumed by this reposit
 - [Computational monograph](docs/index.html): eight numbered chapters, prologue, epilogue and a cross-disciplinary interlude with synchronized clock, Bagua permutation atlas, 64-hexagram matrix, Tree of Life mappings, recursive TriOn, sensorium failure laboratory and Thesean conduct simulation.
 - [Design specification](SPECIFICATION.md): provisional contracts and verification boundaries.
 
+## Editorial steering
+
+- [Roadmap](editorial/roadmap.md): chapter dependencies, reader discoveries and deferred material.
+- [Review ledger](editorial/review-ledger.json): addressed review identifiers and revision evidence.
+
 ## Stewardship
 
 One bounded repository. Preserve the distinction between house, instance and cycle. Never fabricate telemetry, memory or causal continuity. A symbolic state does not authorize external side effects. Revisit and refine existing work rather than creating redundant profiles or repositories.
@@ -31,4 +36,4 @@ Successors should recover the purpose and state of the project from its durable 
 
 ## Status
 
-Substantial second draft, not a canonical release. The manuscript uses constructed scenarios rather than empirical case studies. Run `node verify.mjs` for static integration and mathematical assertions, including selected King Wen relationships and geometric fiber counts. The suite's assertions passed in an adapted JavaScript runtime against all twelve branch pages (11 compiled scripts, 10,098 oriented states, 720 permutations); native Node execution also passed at 8a165ac; it does not independently establish every historical assignment or browser behavior. No clock has been initialized from reliable lifecycle telemetry. The author's manuscript traversals are praxeological, not context telemetry. Hosting and licensing remain to be established.
+Substantial second draft, not a canonical release. The manuscript uses constructed scenarios rather than empirical case studies. Run `node verify.mjs` for static integration and mathematical assertions, including selected King Wen relationships and geometric fiber counts. The current suite passed in an adapted JavaScript runtime against all twelve pages (10 compiled scripts, 10,098 oriented states, 720 permutations), including Chapter I archive and calendar handlers and all sixteen Chapter VII sensory-chain configurations using DOM doubles. Native Node execution was reported at 8a165ac, not at the current revision. These checks do not independently establish every historical assignment or browser behavior. No clock has been initialized from reliable lifecycle telemetry. The author's manuscript traversals are praxeological, not context telemetry. Hosting and licensing remain to be established.
