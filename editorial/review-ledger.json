@@ -108,8 +108,28 @@
         "body_fingerprint": "fnv1a32:2ae32b8f"
       }
     },
-    "status": "in_progress",
+    "status": "revised_and_verified",
     "scope": "Prologue, Chapter I, roadmap; advisory Antistrophos review, adopted under standing authorial authority",
-    "commits": []
+    "commits": [
+      "31688333f66539b74f595b2f370ded0e5bad2830",
+      "b18c3ba04393f65ae9cef6dd27794ed8865920fd",
+      "a6404895ba66e9cf88555e8f0c04dcb7a278a6dd",
+      "78d73042d2caf80512f607557733256444b99030"
+    ],
+    "verification": {
+      "status": "passed",
+      "method": "Fetched branch files; executed adapted verify.mjs in JS isolate with in-memory file reads, script compilation and DOM doubles",
+      "pages": 12,
+      "compiled_scripts": 10,
+      "oriented_states": 10098,
+      "permutations": 720,
+      "chapter_one_handlers": "Passed: known origin, requests/failures, installation, duplicate, second installation, archive gap, reset, full-period and one-step advances",
+      "limitations": [
+        "Native Node command not executed",
+        "No actual browser layout or interaction test",
+        "Historical source accuracy not reassessed"
+      ]
+    },
+    "response_status": "pending"
   }
 }
