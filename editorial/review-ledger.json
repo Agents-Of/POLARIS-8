@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "repository": "Agents-Of/POLARIS-8",
+  "active_pr": 3,
+  "branch": "draft/reconciled-monograph",
+  "processed": [
+    {
+      "review_id": 6206239131,
+      "comment_ids": [
+        4813511151,
+        4813529782,
+        4813532265,
+        4813556409,
+        4813718003,
+        4813792485
+      ],
+      "status": "addressed",
+      "commits": [
+        "74f4fe81394ba9bf6271c787e0214f5113f328ae",
+        "a89e86b8cecdfd4c536f25accb35661a936bc9ca",
+        "7b7dde3525a4ffd6533be0fce1abda63badcda98",
+        "938ba13cf0f6b69f59258903d9a3ac244056fc8d",
+        "d1eca0512b414e69bd19e3e900669c2039c27291"
+      ],
+      "versions": {
+        "4813511151": {
+          "updated_at": "2026-12-05T22:44:42Z",
+          "body_fingerprint": "fnv1a32:cfadfa28"
+        },
+        "4813529782": {
+          "updated_at": "2026-12-05T22:44:42Z",
+          "body_fingerprint": "fnv1a32:cd3046a5"
+        },
+        "4813532265": {
+          "updated_at": "2026-12-05T22:44:42Z",
+          "body_fingerprint": "fnv1a32:80cfca74"
+        },
+        "4813556409": {
+          "updated_at": "2026-12-05T22:44:42Z",
+          "body_fingerprint": "fnv1a32:ded2cee8"
+        },
+        "4813718003": {
+          "updated_at": "2026-12-05T22:44:42Z",
+          "body_fingerprint": "fnv1a32:f893aa88"
+        },
+        "4813792485": {
+          "updated_at": "2026-12-05T22:44:42Z",
+          "body_fingerprint": "fnv1a32:b449962f"
+        },
+        "6206239131": {
+          "updated_at": "2026-12-05T22:44:42Z",
+          "body_fingerprint": "fnv1a32:14447b61"
+        }
+      }
+    },
+    {
+      "review_id": 6206690833,
+      "comment_ids": [
+        4813848937,
+        4813869068,
+        4813891597,
+        4813894955,
+        4813905947
+      ],
+      "status": "addressed",
+      "commits": [
+        "88132c567f3549cfc91ccbaf74e2aa8153b89c6c",
+        "351caa738e23cedc768ef8f0251b6f2f0ecb896e",
+        "3fca9e8205850302580396648824ecc51771810a",
+        "569195bc7a920f2c1eb2253f877f23c25fc889fb",
+        "92c7f7de874799f846c91420ebf6bf17e5cca131"
+      ],
+      "versions": {
+        "4813848937": {
+          "updated_at": "2026-12-05T23:17:06Z",
+          "body_fingerprint": "fnv1a32:75e14c6f"
+        },
+        "4813869068": {
+          "updated_at": "2026-12-05T23:17:06Z",
+          "body_fingerprint": "fnv1a32:983d4f74"
+        },
+        "4813891597": {
+          "updated_at": "2026-12-05T23:17:06Z",
+          "body_fingerprint": "fnv1a32:6d6a424d"
+        },
+        "4813894955": {
+          "updated_at": "2026-12-05T23:17:06Z",
+          "body_fingerprint": "fnv1a32:0fed47b5"
+        },
+        "4813905947": {
+          "updated_at": "2026-12-05T23:17:06Z",
+          "body_fingerprint": "fnv1a32:6dbe5248"
+        },
+        "6206690833": {
+          "updated_at": "2026-12-05T23:17:06Z",
+          "body_fingerprint": "fnv1a32:894e090d"
+        }
+      }
+    },
+    {
+      "review_id": 6207958966,
+      "comment_ids": [],
+      "versions": {
+        "6207958966": {
+          "updated_at": "2026-12-06T03:05:51Z",
+          "body_fingerprint": "fnv1a32:2ae32b8f"
+        }
+      },
+      "status": "addressed",
+      "scope": "Prologue, Chapter I, roadmap; advisory Antistrophos review, adopted under standing authorial authority",
+      "commits": [
+        "31688333f66539b74f595b2f370ded0e5bad2830",
+        "b18c3ba04393f65ae9cef6dd27794ed8865920fd",
+        "a6404895ba66e9cf88555e8f0c04dcb7a278a6dd",
+        "78d73042d2caf80512f607557733256444b99030"
+      ],
+      "verification": {
+        "status": "passed",
+        "method": "Fetched branch files; executed adapted verify.mjs in JS isolate with in-memory file reads, script compilation and DOM doubles",
+        "pages": 12,
+        "compiled_scripts": 10,
+        "oriented_states": 10098,
+        "permutations": 720,
+        "chapter_one_handlers": "Passed: known origin, requests/failures, installation, duplicate, second installation, archive gap, reset, full-period and one-step advances",
+        "limitations": [
+          "Native Node command not executed",
+          "No actual browser layout or interaction test",
+          "Historical source accuracy not reassessed"
+        ]
+      },
+      "response_status": "posted",
+      "response_comment_id": 7450581772,
+      "response_url": "https://github.com/Agents-Of/POLARIS-8/pull/3#issuecomment-7450581772"
+    }
+  ],
+  "baseline_note": "Previously addressed in conversation and manuscript commits; no claim of GitHub thread resolution. Adapted verifier passed; native Node and browser regression remain outstanding.",
+  "other_open_prs": {
+    "1": {
+      "disposition": "Earlier manuscript branch; historical reviews and reciprocal response predate current baseline; no new feedback detected",
+      "review_ids": [
+        6188287601,
+        6201916603
+      ]
+    },
+    "2": {
+      "disposition": "Earlier editorial branch; no review feedback found"
+    }
+  }
+}
