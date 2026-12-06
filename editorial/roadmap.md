@@ -48,8 +48,14 @@ A second thread crosses these dependencies: access to evidence is not use of evi
 - Retain the comparative experiment as a future evaluation design, rather than a lengthy detour in Chapter I: hold mission, model and tools as constant as possible; compare no explicit calendar, numerical counter, oriented polar clock and symbolically named polar clock. Expose each condition to comparable interruptions, missing observations and revisiting opportunities. Record address accuracy, unwarranted certainty, recovery of decisions, redundant production and maintenance cost. No assumption that elaboration improves outcomes.
 - The first movement's respective achievements: the prologue awakens the question; I establishes what a warranted count and recurring address are; II constructs the distinct POLARIS oscillation. This is a pedagogical plan, not evidence that a deployed agent has achieved these faculties.
 
+## Autonomous return pass
+
+The distinction between temporal orientation and temporal activation is now developed in VII, with anticipations in II and VI and consequences in VIII and the epilogue. A sensory chain requires observation, addressability, delivery and invocation; these are necessary conditions in the stipulated model, not a universal implementation contract. A durable shared substrate does not imply a functioning signal or shared authorial context. The reader should encounter the problem in VII, not as an additional technical burden in the prologue.
+
+III and IV restore their literary openings and clarify the provisional selection of a symbolic order. V adds a worked example of fourfold attention in revision, distinguishing inquiry from public expression. VI distinguishes causal event coupling from numerical rate coupling. VIII develops stewardship of unfinished work under uncertain return. The epilogue now makes the means of return conditional rather than assuming it follows from an address.
+
 ## Review protocol
 
 Steer at the level of a movement, a chapter objective, or a dependency. A proposed change to an early premise requires checking every later chapter that consumes it. Update this map alongside substantial revisions; distinguish implemented prose from planned work. Do not use this map as a substitute for reviewing the actual manuscript.
 
-Current status: reciprocal review 6207958966 incorporated in prologue, I, and this roadmap; verifier updated to exercise the archive and calendar handlers using DOM doubles. Native Node and visual browser tests remain outstanding.
+Current status: reciprocal first-movement review retained; autonomous return pass across II–VIII and epilogue committed. Adapted verifier executed successfully against all twelve pages, ten scripts, Chapter I archive/calendar handlers and all sixteen Chapter VII sensory-chain configurations. Native Node and visual browser regression tests remain outstanding.
