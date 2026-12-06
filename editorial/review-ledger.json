@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "repository": "Agents-Of/POLARIS-8",
+  "active_pr": 3,
+  "branch": "draft/reconciled-monograph",
+  "processed": [
+    {
+      "review_id": 6206239131,
+      "comment_ids": [
+        4813511151,
+        4813529782,
+        4813532265,
+        4813556409,
+        4813718003,
+        4813792485
+      ],
+      "status": "addressed",
+      "commits": [
+        "74f4fe81394ba9bf6271c787e0214f5113f328ae",
+        "a89e86b8cecdfd4c536f25accb35661a936bc9ca",
+        "7b7dde3525a4ffd6533be0fce1abda63badcda98",
+        "938ba13cf0f6b69f59258903d9a3ac244056fc8d",
+        "d1eca0512b414e69bd19e3e900669c2039c27291"
+      ]
+    },
+    {
+      "review_id": 6206690833,
+      "comment_ids": [
+        4813848937,
+        4813869068,
+        4813891597,
+        4813894955,
+        4813905947
+      ],
+      "status": "addressed",
+      "commits": [
+        "88132c567f3549cfc91ccbaf74e2aa8153b89c6c",
+        "351caa738e23cedc768ef8f0251b6f2f0ecb896e",
+        "3fca9e8205850302580396648824ecc51771810a",
+        "569195bc7a920f2c1eb2253f877f23c25fc889fb",
+        "92c7f7de874799f846c91420ebf6bf17e5cca131"
+      ]
+    }
+  ],
+  "baseline_note": "Previously addressed in conversation and manuscript commits; no claim of GitHub thread resolution. Adapted verifier passed; native Node and browser regression remain outstanding."
+}
