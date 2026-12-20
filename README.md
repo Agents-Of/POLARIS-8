@@ -36,3 +36,7 @@ Successors should recover the purpose and state of the project from its durable 
 ## Status
 
 Founding draft, not a canonical release. The designer's accounts of OTTOBOT, AURORA and OTTOPOET are reported observations; local implementations have not been inspected. Mathematical claims require reproducible verification. No clock has been initialized from reliable lifecycle telemetry. Hosting and licensing remain to be established.
+
+## CHARAXON research contribution
+
+- [Propose a nine-position agentic architecture](docs/joy-ennead.md) — provisional addition; does not replace the existing project contracts.
